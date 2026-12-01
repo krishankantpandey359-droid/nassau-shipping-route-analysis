@@ -1,4 +1,9 @@
 # Nassau Candy Distributor
+
+## GitHub Actions
+
+[![CI](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/workflows/project-checks.yml/badge.svg?branch=main)](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/workflows/project-checks.yml)
+
 ## Order and Shipping Data Quality Diagnostics
 
 An interactive Streamlit dashboard and reproducible Python data pipeline for exploring the Nassau Candy Distributor dataset.
@@ -290,7 +295,3 @@ The supplied source contains a material date anomaly. Do not present route ranki
 - Analysis: Order and Shipping Data Quality Diagnostics
 - Application: Python and Streamlit
 - Repository: GitHub
-
-## Latest GitHub Actions validation
-
-Latest successful main-branch workflow run verified on 26 November 2026: [GitHub Actions run #45799511352](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/runs/45799511352). This confirms the configured automated checks, not every manual or deployment feature.
