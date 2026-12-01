@@ -1,4 +1,9 @@
 # Nassau Candy Distributor
+
+## GitHub Actions
+
+[![CI](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/workflows/project-checks.yml/badge.svg?branch=main)](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/workflows/project-checks.yml)
+
 ## Order and Shipping Data Quality Diagnostics
 
 An interactive Streamlit dashboard and reproducible Python data pipeline for exploring the Nassau Candy Distributor dataset.
