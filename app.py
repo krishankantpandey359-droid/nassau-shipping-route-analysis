@@ -262,7 +262,7 @@ selected_modes = st.sidebar.multiselect(
 
 include_anomalies = st.sidebar.checkbox(
     "Include anomalous dates in diagnostic charts",
-    value=False,
+    value=True,
 )
 
 st.sidebar.markdown("---")
