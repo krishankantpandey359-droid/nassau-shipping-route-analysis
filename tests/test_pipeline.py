@@ -109,6 +109,7 @@ class PipelineTests(unittest.TestCase):
             ("11-01-2025", "10-01-2025"),
             ("01-01-2025", "02-01-2025"),
             ("01-01-2025", "02-07-2025"),
+            ("01-01-2025", "30-06-2025"),  # Exactly 180 days, the threshold boundary.
         ]
 
         for index, (order_date, ship_date) in enumerate(test_dates):
@@ -138,7 +139,7 @@ class PipelineTests(unittest.TestCase):
 
             result, audit = load_data(csv_path)
 
-        expected_anomalies = [False, True, True, False, True]
+        expected_anomalies = [False, True, True, False, True, False]
 
         self.assertEqual(
             result["Date anomaly"].tolist(),
@@ -168,6 +169,10 @@ class PipelineTests(unittest.TestCase):
             result["Lead Time Days"].iloc[4],
             182
         )
+
+        # The screening rule is strictly greater than 180 days.
+        self.assertEqual(result["Lead Time Days"].iloc[5], 180)
+        self.assertFalse(result["Date anomaly"].iloc[5])
 
     def test_exact_duplicate_source_rows_are_removed_but_order_lines_remain(self):
         rows = []
