@@ -298,4 +298,4 @@ The supplied source contains a material date anomaly. Do not present route ranki
 
 ## Latest GitHub Actions validation
 
-Latest successful main-branch workflow run verified on 26 November 2026: [GitHub Actions run #45799511352](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/runs/45799511352). This confirms the configured automated checks, not every manual or deployment feature.
+Latest successful main-branch GitHub Actions run verified on 5 December 2026: [run #47518979127](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis/actions/runs/47518979127). This confirms the configured automated checks for that commit, not every manual or deployment feature.
