@@ -6,7 +6,7 @@
 
 ## Order and Shipping Data Quality Diagnostics
 
-An interactive Streamlit dashboard and reproducible Python data pipeline for exploring the Nassau Candy Distributor dataset.
+An interactive Streamlit dashboard and reproducible Python data pipeline for order and shipping data quality diagnostics using the Nassau Candy Distributor dataset.
 
 This project summarizes order records, inferred factory-to-customer state assignments, shipping modes, geographic distribution, and recorded date fields. The supplied source has a critical date anomaly: all 10,194 records have recorded lead times above the provisional 180-day screening threshold. Therefore, lead-time summaries and route rankings are diagnostics of the supplied data only. They are not evidence of actual shipping efficiency or service performance.
 

@@ -240,10 +240,6 @@ class PipelineTests(unittest.TestCase):
                 load_data(csv_path)
 
 
-if __name__ == "__main__":
-    unittest.main(verbosity=2)
-
-
 def test_dashboard_section_options_have_matching_render_branches():
     import ast
     import re
@@ -265,3 +261,7 @@ def test_dashboard_section_options_have_matching_render_branches():
         "options_without_render_branch": sorted(set(options) - branches),
         "branches_without_selector_option": sorted(branches - set(options)),
     }
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
